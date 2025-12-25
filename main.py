@@ -1,0 +1,7 @@
+len=input("please type length:\n")
+wid=input("please type width:\n")
+price=input("how much for 1 meter? :\n")
+area=(float(len)*float(wid))
+print("the total area is:" + str(area))
+money=(float(area)*float(price))
+print("Give the guy"+str(money))
